@@ -1,16 +1,142 @@
 
-<title>A Tribute to Koubis </title>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<h1>You're an Amazing Person, Koubis </h1>
+<title>A Tribute to Koubis</title>
 
-<p class="subtitle">
-A website dedicated to koubis by me.
-</p>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-<div class="card">
-<h2> Koubis, You're the best</h2>
-<p>
-Koubis hope you join the project loures
-</p>
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+    background: #080817;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Animated background */
+body::before {
+    content: "";
+    position: fixed;
+    inset: -50%;
+    background:
+        radial-gradient(circle at 30% 40%, #7928ca55, transparent 35%),
+        radial-gradient(circle at 70% 60%, #ed36a555, transparent 35%);
+    animation: move 12s ease-in-out infinite alternate;
+    z-index: -2;
+}
+
+@keyframes move {
+    to { transform: translate(8%, -5%) rotate(15deg); }
+}
+
+.container {
+    width: 90%;
+    max-width: 750px;
+    text-align: center;
+    padding: 55px 35px;
+    border-radius: 30px;
+    background: rgba(255,255,255,0.055);
+    border: 1px solid rgba(255,255,255,0.15);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 80px #9b42ff22;
+    animation: entrance 1.2s ease;
+}
+
+@keyframes entrance {
+    from {
+        opacity: 0;
+        transform: translateY(35px) scale(0.96);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+h1 {
+    font-size: clamp(32px, 6vw, 55px);
+    margin-bottom: 20px;
+    background: linear-gradient(90deg, #ff73c8, #b38aff, #ff73c8);
+    background-size: 200%;
+    -webkit-background-clip: text;
+    color: transparent;
+    animation: shine 5s linear infinite;
+}
+
+@keyframes shine {
+    to { background-position: 200%; }
+}
+
+.subtitle {
+    color: #c9b9e8;
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+
+.card {
+    padding: 35px 25px;
+    border-radius: 22px;
+    background: rgba(160,100,255,0.08);
+    border: 1px solid #c18aff33;
+    box-shadow: 0 0 25px #a855f711;
+    transition: 0.4s ease;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #d78aff;
+    box-shadow: 0 0 35px #b34cff44;
+}
+
+.card h2 {
+    color: #e6a3ff;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.card p {
+    color: #e0d9ed;
+    font-size: 18px;
+    line-height: 1.9;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>A Tribute to Koubis</h1>
+
+    <h1>You're an Amazing Person, Koubis</h1>
+
+    <p class="subtitle">
+        A website dedicated to koubis by me.
+    </p>
+
+    <div class="card">
+        <h2>Koubis, You're the best</h2>
+
+        <p>
+            Koubis hope you join the project loures
+        </p>
+    </div>
+
 </div>
 
+</body>
+</html>
